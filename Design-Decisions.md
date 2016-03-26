@@ -1,4 +1,4 @@
 Hello Protocol
 --------------
 * Use UDP
-* Hello protocol 10090
+* Hello protocol socket 10090
