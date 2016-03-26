@@ -5,3 +5,4 @@ Hello Protocol
 * hello packet should contain
      - neighbour list + neighbour socket
      - files related to client
+     - neighbour credit count
